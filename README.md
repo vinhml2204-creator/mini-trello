@@ -1,4 +1,8 @@
 # Mini Trello - Kanban Task Management App
+## Live Demo
+- **Frontend:** https://mini-trello-topaz-eight.vercel.app
+- **Backend API:** https://mini-trello-api-psnn.onrender.com
+*(Lưu ý: Backend chạy trên gói Free của Render nên lần đầu truy cập có thể mất 30–50 giây để khởi động server.)*
 
 A full-stack Kanban task management web application inspired by Trello/Jira, built with the MERN stack.
 
